@@ -4,7 +4,7 @@ Code, split indices, derived tables and the figure for a benchmark of a frozen f
 
 **Scope.** This is a controlled benchmark on synthetic identities with a closed-set gallery. It is not a validation of any classroom attendance system, it makes no claim about operational accuracy in a school, and it is not a surveillance tool. The repository ships no face images and no model weights.
 
-Status: preprint draft, not submitted anywhere. The paper text is not part of this repository yet.
+Status: the manuscript is submitted to Preprints.org and is in screening. The DOI and the preprint link will be added here once it is posted. The paper text is not part of this repository yet.
 
 ## What reproduces what
 
@@ -87,11 +87,11 @@ The scripts use absolute paths under `/downloads/paper` from the author's workin
 
 ## Licence
 
-No licence file is included yet: the code licence is the author's decision and will be added before this repository is made public. If you need terms now, ask the author. DigiFace-1M images and the pretrained weights are not covered by any licence granted here; they keep their own terms.
+The code in this repository is released under the MIT License; see `LICENSE`. DigiFace-1M images and the pretrained weights are not covered by that licence; they keep their own terms.
 
 ## Citation
 
-If you use this benchmark, cite the paper (not yet posted) and DigiFace-1M:
+If you use this benchmark, cite the preprint (DOI to be added here once it is posted) and DigiFace-1M:
 
 Bae, de La Gorce, Baltrusaitis, Hewitt, Chen, Valentin, Cipolla, Shen. DigiFace-1M: 1 Million Digital Face Images for Face Recognition. WACV 2023. arXiv:2210.02579
 
