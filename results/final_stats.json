@@ -1,0 +1,8 @@
+{
+  "spearman_matched": 0.9505494505494505,
+  "n_mfn_1k": 839,
+  "n_fn_500": 418,
+  "n_matched": 418,
+  "dropped_mfn": 161,
+  "dropped_fn": 82
+}

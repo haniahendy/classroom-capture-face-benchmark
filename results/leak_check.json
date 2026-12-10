@@ -1,0 +1,226 @@
+{
+  "mfn_1k": {
+    "label": "MobileFaceNet, 1000 identities",
+    "n_ids": 1000,
+    "n_overlap": 161,
+    "n_clean": 839,
+    "conditions": {
+      "clean": {
+        "rank1_1enrol_all": 0.7788333333333334,
+        "rank1_3enrol_all": 0.9006666666666666,
+        "rank1_1enrol_clean": 0.7836710369487485,
+        "rank1_3enrol_clean": 0.9016686531585221,
+        "rank1_1enrol_overlap": 0.8643892339544513,
+        "rank1_3enrol_overlap": 0.953416149068323
+      },
+      "res64": {
+        "rank1_1enrol_all": 0.7595,
+        "rank1_3enrol_all": 0.89,
+        "rank1_1enrol_clean": 0.7685736988478348,
+        "rank1_3enrol_clean": 0.890544298768375,
+        "rank1_1enrol_overlap": 0.8488612836438924,
+        "rank1_3enrol_overlap": 0.943064182194617
+      },
+      "res48": {
+        "rank1_1enrol_all": 0.739,
+        "rank1_3enrol_all": 0.873,
+        "rank1_1enrol_clean": 0.7499006754072308,
+        "rank1_3enrol_clean": 0.8738577671831546,
+        "rank1_1enrol_overlap": 0.8333333333333334,
+        "rank1_3enrol_overlap": 0.9409937888198758
+      },
+      "res32": {
+        "rank1_1enrol_all": 0.661,
+        "rank1_3enrol_all": 0.814,
+        "rank1_1enrol_clean": 0.6696464044497418,
+        "rank1_3enrol_clean": 0.8138657131505761,
+        "rank1_1enrol_overlap": 0.7846790890269151,
+        "rank1_3enrol_overlap": 0.8985507246376812
+      },
+      "res24": {
+        "rank1_1enrol_all": 0.5496666666666666,
+        "rank1_3enrol_all": 0.7095,
+        "rank1_1enrol_clean": 0.5591974572904251,
+        "rank1_3enrol_clean": 0.7127532777115614,
+        "rank1_1enrol_overlap": 0.7060041407867494,
+        "rank1_3enrol_overlap": 0.8271221532091098
+      },
+      "blur1.5": {
+        "rank1_1enrol_all": 0.703,
+        "rank1_3enrol_all": 0.846,
+        "rank1_1enrol_clean": 0.7121573301549463,
+        "rank1_3enrol_clean": 0.8474374255065554,
+        "rank1_1enrol_overlap": 0.8095238095238095,
+        "rank1_3enrol_overlap": 0.917184265010352
+      },
+      "blur3.0": {
+        "rank1_1enrol_all": 0.4708333333333333,
+        "rank1_3enrol_all": 0.6253333333333333,
+        "rank1_1enrol_clean": 0.4854986094557012,
+        "rank1_3enrol_clean": 0.6297179181565355,
+        "rank1_1enrol_overlap": 0.6221532091097308,
+        "rank1_3enrol_overlap": 0.7753623188405797
+      },
+      "motion7": {
+        "rank1_1enrol_all": 0.683,
+        "rank1_3enrol_all": 0.8321666666666667,
+        "rank1_1enrol_clean": 0.6903059197457291,
+        "rank1_3enrol_clean": 0.8347238776321018,
+        "rank1_1enrol_overlap": 0.8012422360248447,
+        "rank1_3enrol_overlap": 0.9047619047619048
+      },
+      "jpeg25": {
+        "rank1_1enrol_all": 0.7031666666666667,
+        "rank1_3enrol_all": 0.8405,
+        "rank1_1enrol_clean": 0.7129519268970997,
+        "rank1_3enrol_clean": 0.8406833531982519,
+        "rank1_1enrol_overlap": 0.8002070393374742,
+        "rank1_3enrol_overlap": 0.9202898550724637
+      },
+      "jpeg10": {
+        "rank1_1enrol_all": 0.514,
+        "rank1_3enrol_all": 0.6655,
+        "rank1_1enrol_clean": 0.5218514104092173,
+        "rank1_3enrol_clean": 0.6666666666666666,
+        "rank1_1enrol_overlap": 0.6635610766045549,
+        "rank1_3enrol_overlap": 0.8053830227743272
+      },
+      "lowlight": {
+        "rank1_1enrol_all": 0.5445,
+        "rank1_3enrol_all": 0.6706666666666666,
+        "rank1_1enrol_clean": 0.5524433849821215,
+        "rank1_3enrol_clean": 0.6708382995629718,
+        "rank1_1enrol_overlap": 0.6656314699792961,
+        "rank1_3enrol_overlap": 0.7846790890269151
+      },
+      "occl30": {
+        "rank1_1enrol_all": 0.5985,
+        "rank1_3enrol_all": 0.7485,
+        "rank1_1enrol_clean": 0.6058800158919349,
+        "rank1_3enrol_clean": 0.7510925705204609,
+        "rank1_1enrol_overlap": 0.7443064182194618,
+        "rank1_3enrol_overlap": 0.84472049689441
+      },
+      "classroom": {
+        "rank1_1enrol_all": 0.583,
+        "rank1_3enrol_all": 0.7323333333333333,
+        "rank1_1enrol_clean": 0.5935637663885578,
+        "rank1_3enrol_clean": 0.7359952324195471,
+        "rank1_1enrol_overlap": 0.7153209109730849,
+        "rank1_3enrol_overlap": 0.8240165631469979
+      }
+    }
+  },
+  "fn_500": {
+    "label": "FaceNet, 500 identities",
+    "n_ids": 500,
+    "n_overlap": 82,
+    "n_clean": 418,
+    "conditions": {
+      "clean": {
+        "rank1_1enrol_all": 0.4846666666666667,
+        "rank1_3enrol_all": 0.6336666666666667,
+        "rank1_1enrol_clean": 0.4988038277511962,
+        "rank1_3enrol_clean": 0.6411483253588517,
+        "rank1_1enrol_overlap": 0.6422764227642277,
+        "rank1_3enrol_overlap": 0.7865853658536586
+      },
+      "res64": {
+        "rank1_1enrol_all": 0.4776666666666667,
+        "rank1_3enrol_all": 0.6173333333333333,
+        "rank1_1enrol_clean": 0.490829346092504,
+        "rank1_3enrol_clean": 0.6291866028708134,
+        "rank1_1enrol_overlap": 0.6341463414634146,
+        "rank1_3enrol_overlap": 0.7784552845528455
+      },
+      "res48": {
+        "rank1_1enrol_all": 0.45966666666666667,
+        "rank1_3enrol_all": 0.5923333333333334,
+        "rank1_1enrol_clean": 0.47129186602870815,
+        "rank1_3enrol_clean": 0.6004784688995215,
+        "rank1_1enrol_overlap": 0.6117886178861789,
+        "rank1_3enrol_overlap": 0.7642276422764228
+      },
+      "res32": {
+        "rank1_1enrol_all": 0.37366666666666665,
+        "rank1_3enrol_all": 0.49833333333333335,
+        "rank1_1enrol_clean": 0.3871610845295056,
+        "rank1_3enrol_clean": 0.509170653907496,
+        "rank1_1enrol_overlap": 0.5345528455284553,
+        "rank1_3enrol_overlap": 0.6788617886178862
+      },
+      "res24": {
+        "rank1_1enrol_all": 0.23033333333333333,
+        "rank1_3enrol_all": 0.32866666666666666,
+        "rank1_1enrol_clean": 0.24681020733652312,
+        "rank1_3enrol_clean": 0.3456937799043062,
+        "rank1_1enrol_overlap": 0.40040650406504064,
+        "rank1_3enrol_overlap": 0.5264227642276422
+      },
+      "blur1.5": {
+        "rank1_1enrol_all": 0.41433333333333333,
+        "rank1_3enrol_all": 0.5486666666666666,
+        "rank1_1enrol_clean": 0.42783094098883573,
+        "rank1_3enrol_clean": 0.5542264752791068,
+        "rank1_1enrol_overlap": 0.5813008130081301,
+        "rank1_3enrol_overlap": 0.7296747967479674
+      },
+      "blur3.0": {
+        "rank1_1enrol_all": 0.13266666666666665,
+        "rank1_3enrol_all": 0.182,
+        "rank1_1enrol_clean": 0.1423444976076555,
+        "rank1_3enrol_clean": 0.18740031897926634,
+        "rank1_1enrol_overlap": 0.2682926829268293,
+        "rank1_3enrol_overlap": 0.3617886178861789
+      },
+      "motion7": {
+        "rank1_1enrol_all": 0.38033333333333336,
+        "rank1_3enrol_all": 0.512,
+        "rank1_1enrol_clean": 0.39035087719298245,
+        "rank1_3enrol_clean": 0.5167464114832536,
+        "rank1_1enrol_overlap": 0.5630081300813008,
+        "rank1_3enrol_overlap": 0.6747967479674797
+      },
+      "jpeg25": {
+        "rank1_1enrol_all": 0.44366666666666665,
+        "rank1_3enrol_all": 0.5733333333333334,
+        "rank1_1enrol_clean": 0.4573365231259968,
+        "rank1_3enrol_clean": 0.5821371610845295,
+        "rank1_1enrol_overlap": 0.6036585365853658,
+        "rank1_3enrol_overlap": 0.7560975609756098
+      },
+      "jpeg10": {
+        "rank1_1enrol_all": 0.2816666666666667,
+        "rank1_3enrol_all": 0.38333333333333336,
+        "rank1_1enrol_clean": 0.2930622009569378,
+        "rank1_3enrol_clean": 0.3923444976076555,
+        "rank1_1enrol_overlap": 0.4573170731707317,
+        "rank1_3enrol_overlap": 0.5630081300813008
+      },
+      "lowlight": {
+        "rank1_1enrol_all": 0.29533333333333334,
+        "rank1_3enrol_all": 0.392,
+        "rank1_1enrol_clean": 0.3038277511961722,
+        "rank1_3enrol_clean": 0.39712918660287083,
+        "rank1_1enrol_overlap": 0.43089430894308944,
+        "rank1_3enrol_overlap": 0.5345528455284553
+      },
+      "occl30": {
+        "rank1_1enrol_all": 0.2826666666666667,
+        "rank1_3enrol_all": 0.4126666666666667,
+        "rank1_1enrol_clean": 0.28827751196172247,
+        "rank1_3enrol_clean": 0.414274322169059,
+        "rank1_1enrol_overlap": 0.4878048780487805,
+        "rank1_3enrol_overlap": 0.6483739837398373
+      },
+      "classroom": {
+        "rank1_1enrol_all": 0.305,
+        "rank1_3enrol_all": 0.41233333333333333,
+        "rank1_1enrol_clean": 0.31778309409888356,
+        "rank1_3enrol_clean": 0.41985645933014354,
+        "rank1_1enrol_overlap": 0.4654471544715447,
+        "rank1_3enrol_overlap": 0.5772357723577236
+      }
+    }
+  }
+}
