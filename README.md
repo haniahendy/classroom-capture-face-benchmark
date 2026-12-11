@@ -24,6 +24,7 @@ Status: the manuscript is submitted to Preprints.org and is in screening. The DO
 | `results/final_tables.csv` | every measured number, one row per backbone x cohort x enrolment size x condition |
 | `results/final_stats.json` | cohort sizes and the Spearman correlation across backbones |
 | `results/leak_check.json` | the measurement that motivated the cohort filter |
+| `requirements.txt` | pinned versions of the environment used for every number |
 
 ## Data
 
@@ -77,13 +78,13 @@ Closed-set rank-1, one enrolment image, 839 identities (MobileFaceNet-ArcFace):
 ## Reproducing
 
 1. Download and unzip DigiFace-1M `subjects_0-1999_72_imgs`; keep the `subjects_0-1999_72_imgs` folder layout (identity folders named by number, images `0.png` .. `71.png`).
-2. Get the two backbones as above and put `w600k_mbf.onnx` next to the code.
+2. Get the two backbones as above. `src/run_grid.py` expects the ONNX model at `/downloads/paper/buffalo/w600k_mbf.onnx` by default; put the file there or pass `--model`.
 3. `python src/run_grid.py --data <dataset dir> --n-ids 1000 --tag _1k` (MobileFaceNet, thirteen conditions).
 4. `python src/run_grid_facenet.py --data <dataset dir> --n-ids 500 --tag _fn` (FaceNet).
 5. `python src/gallery_extra.py` (enrolment images 1 and 2).
 6. `python src/final_tables.py`, then `python src/final_plot.py` and `python src/gen_results.py`.
 
-The scripts use absolute paths under `/downloads/paper` from the author's working machine; edit the constants at the top of each file to point at your own directories. Environment: Python 3.10, `numpy`, `pillow`, `onnxruntime`, `torch`, `torchvision`, `facenet-pytorch`, `matplotlib`, `pandas`; one CPU core is enough. Seeds are fixed at 0 for the split and for the low-light noise.
+The scripts use absolute paths under `/downloads/paper` from the author's working machine. `--data` and `--model` are flags on the two grid runners; the output paths are constants near the top of each script. Point both at your own directories before running. Environment: Python 3.10, `numpy`, `pillow`, `onnxruntime`, `torch`, `torchvision`, `facenet-pytorch`, `matplotlib`, `pandas`; one CPU core is enough. Seeds are fixed at 0 for the split and for the low-light noise.
 
 ## Licence
 
